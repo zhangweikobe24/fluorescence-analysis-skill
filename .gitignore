@@ -1,0 +1,26 @@
+# Images (too large for GitHub)
+*.tif
+*.tiff
+*.ome.tif
+*.ome.tiff
+*.nd2
+*.czi
+*.lif
+
+# Analysis output
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
